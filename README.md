@@ -1,4 +1,4 @@
-# Enterprise Apigee DR & Ransomware Resilience Platform
+# Enterprise Apigee DR & Ransomware Resilience 
 
 > **Production-grade Apigee Disaster Recovery framework covering isolated DR org provisioning, full configuration replication, DNS cutover automation, RTO/RPO-backed DR drills, RBAC hardening, and executive-ready runbooks — built so failover is repeatable, predictable, and never touches production.**
 
@@ -65,9 +65,9 @@ The DR environment is an **isolated warm-standby Apigee org** — fully replicat
 │               │                                                               │
 │               │  Encrypted remote backups (air-gapped from prod)              │
 │               ▼                                                               │
-│  ┌──────────────── DR ENVIRONMENT ────────────┐                               │
+│  ┌──────────────── DR ENVIRONMENT ──────────── ┐                              │
 │  │                                             │                              │
-│  │   Apigee DR Org  ← ISOLATED, WARM STANDBY  │                               │
+│  │   Apigee DR Org  ← ISOLATED, WARM STANDBY   │                              │
 │  │   ├── Proxies (replicated)                  │                              │
 │  │   ├── KVMs / TargetServers                  │                              │
 │  │   ├── Keystores / Truststores               │                              │
@@ -79,10 +79,10 @@ The DR environment is an **isolated warm-standby Apigee org** — fully replicat
 │               │                                                               │
 │               │  DNS CNAME switch (pre-approved, < 15 min RTO)                │
 │               ▼                                                               │
-│  ┌──────────────── DNS / NETWORK ─────────────┐                               │
+│  ┌──────────────── DNS / NETWORK ───────────── ┐                              │
 │  │                                             │                              │
 │  │   api.company.com  →  PROD (normal)         │                              │
-│  │   api.company.com  →  DR   (during failover)│                             │
+│  │   api.company.com  →  DR   (during failover)│                              │
 │  │                                             │                              │
 │  │   Pre-approved firewall routes to backends  │                              │
 │  │   Pre-validated cert chains on DR org       │                              │
